@@ -22,7 +22,7 @@ spec:
   ingressClassName: nginx
   tls:
     - hosts:
-        - logs.pod5eomm.store
+        - logs.pod5ecomm.store
       secretName: logs-tls
   rules:
     - host: logs.pod5ecomm.store
